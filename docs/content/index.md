@@ -51,7 +51,7 @@ Copy `.env.example` to `.env`. Variables follow a two-level namespace cascade: `
 
 ## Project Structure
 
-```
+```text
 src/
 ├── cli.ts          # yargs entry point and global options
 ├── const.ts        # shared path/OS constants

@@ -1,5 +1,7 @@
 # Log
 
+<!-- markdownlint-disable MD024 -->
+
 A logger with different levels and formatting options.
 
 This provides functions for logging messages with different log levels (error, info, success, warning). Each log level has its own formatting for better readability.

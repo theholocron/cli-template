@@ -2,7 +2,7 @@
 
 An `ora` spinner wrapper for long-running async tasks.
 
-In non-TTY environments (CI, pipes, tests) the spinner is skipped entirely and `fn` runs directly, so callers need no special handling.
+In non-TTY environments (CI, pipes, tests) the spinner is skipped entirely and `fn` runs directly, so callers need no extra handling.
 
 ## Usage
 

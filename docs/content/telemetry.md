@@ -3,7 +3,7 @@ title: Telemetry
 description: How to enable Sentry error tracking and command-level tracing in your CLI.
 ---
 
-Error telemetry is powered by [Sentry](https://sentry.io) and is **disabled by default**. Nothing is sent until you set a DSN.
+Error telemetry is powered by [Sentry](https://sentry.io) and is **turned off by default**. Nothing is sent until you set a DSN.
 
 ## What is collected
 

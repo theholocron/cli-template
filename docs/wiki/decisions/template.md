@@ -44,7 +44,7 @@ Chosen option: **[Option A]**, because [one-sentence justification].
 
 - …
 
-## Pros and Cons of the Options
+## Benefits and drawbacks of the options
 
 ### [Option A]
 
