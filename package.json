@@ -39,14 +39,13 @@
   },
   "prettier": "@theholocron/prettier-config",
   "dependencies": {
-    "@inquirer/prompts": "catalog:",
     "@sentry/node": "catalog:",
     "@theholocron/env-utils": "catalog:",
+    "@theholocron/kyber": "catalog:",
     "chalk": "catalog:",
     "conf": "catalog:",
     "dotenv": "catalog:",
     "ora": "catalog:",
-    "update-notifier": "catalog:",
     "winston": "catalog:",
     "yargs": "catalog:"
   },
@@ -76,7 +75,6 @@
     "@theholocron/tsdown-config": "catalog:configs",
     "@theholocron/vitest-config": "catalog:configs",
     "@types/node": "catalog:",
-    "@types/update-notifier": "catalog:",
     "@types/yargs": "catalog:",
     "@vitest/coverage-v8": "catalog:",
     "@vitest/eslint-plugin": "catalog:",
@@ -101,7 +99,7 @@
     "typescript-eslint": "catalog:",
     "vitest": "catalog:"
   },
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@10.34.4+sha512.8768be55200ae3f2226b6527fcca2687e14bc4e5f12d7721a0f25da3df47915177058648db4177baf348120fa0ba2752d8d8d93f6beaf1fe64ae18da8de961af",
   "engines": {
     "node": ">=22"
   },
